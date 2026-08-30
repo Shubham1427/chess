@@ -1,0 +1,13 @@
+king - 2
+knight - 27
+
+
+After static final changes with knight table
+Benchmark                         Mode  Cnt   Score   Error  Units
+KnightBenchmark.benchKnightMoves  avgt   20  13.255 ± 0.260  ns/op
+
+After static final changes without knight table
+Result "com.chess.engine.move.generation.benchmark.KnightBenchmark.benchKnightMoves":
+  14.633 ±(99.9%) 0.211 ns/op [Average]
+  (min, avg, max) = (14.208, 14.633, 15.172), stdev = 0.243
+  CI (99.9%): [14.422, 14.844] (assumes normal distribution)
